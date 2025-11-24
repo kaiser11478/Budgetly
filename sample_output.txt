@@ -1,0 +1,155 @@
+====================
+     BUDGETLY
+====================
+1. Set Monthly Budget
+2. Add Expense
+3. View Expenses
+4. Filter by Category
+5. Money Left This Month
+6. Add Last Month Data
+7. Compare Months
+8. Most Spending Category
+9. Most Savings Category
+10. Exit
+Enter your choice: 1
+
+Enter your monthly budget (₹): 5000
+✔ Monthly budget set successfully!
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 2
+
+-- Add Expense --
+Enter expense name: Food
+Enter amount: ₹150
+Enter category: Meals
+✔ Expense added successfully!
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 2
+
+-- Add Expense --
+Enter expense name: Bus Pass
+Enter amount: ₹40
+Enter category: Transport
+✔ Expense added successfully!
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 2
+
+-- Add Expense --
+Enter expense name: Notebook
+Enter amount: ₹70
+Enter category: College
+✔ Expense added successfully!
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 3
+
+----- This Month's Expenses -----
+Food - ₹150 (Meals)
+Bus Pass - ₹40 (Transport)
+Notebook - ₹70 (College)
+---------------------------------
+Total Spent: ₹260
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 4
+
+Enter category to filter: Meals
+
+Expenses under 'Meals':
+Food - ₹150
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 5
+
+----- Budget Summary -----
+Monthly Budget: ₹5000
+Total Spent:   ₹260
+Money Left:    ₹4740
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 6
+
+-- Enter Last Month's Expenses --
+Type 'done' to finish.
+
+Expense name: Food
+Amount: ₹300
+Category: Meals
+
+Expense name: Bus Pass
+Amount: ₹50
+Category: Transport
+
+Expense name: Notebook
+Amount: ₹120
+Category: College
+
+Expense name: done
+✔ Last month's data added successfully!
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 7
+
+----- Spending Comparison -----
+This Month: ₹260
+Last Month: ₹470
+🎉 You spent LESS than last month.
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 8
+
+🔥 Most spending is in 'Meals' (₹150)
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 9
+
+💸 Most savings are in 'College' (₹50)
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 11
+
+❌ Invalid choice. Please try again.
+
+
+====================
+     BUDGETLY
+====================
+Enter your choice: 10
+
+👋 Exiting Budgetly...
